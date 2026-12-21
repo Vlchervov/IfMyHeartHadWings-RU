@@ -1,0 +1,7 @@
+*.arc
+*.exe
+*.dll
+replacements.txt
+1_ws2_orig/
+3_ws2_ready/
+__pycache__/

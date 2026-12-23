@@ -22,6 +22,22 @@ AUTO_WRAP = True
 
 CHAR_BLOCK = re.compile(rb"char\x00([^\x00]*)\x00")
 
+def fix_quote_punctuation(text: str) -> str:
+    """Выравнивает точку после закрывающей кавычки по правилам русской пунктуации."""
+    suffix = ""
+    if text.endswith("%K%P"):
+        suffix = "%K%P"
+        body = text[:-4].rstrip()
+    else:
+        body = text.rstrip()
+
+    if body.endswith((".»", '."')) and not body.endswith(("..»", '.."')):
+        body = body[:-2] + body[-1] + "."
+    elif body.endswith(("»", '"')) and len(body) >= 2 and body[-2] not in ".!?…":
+        body = body + "."
+
+    return body + suffix
+
 
 def wrap_dialogue(text: str, max_len: int, block_idx: int = 0) -> str:
     """Разбивает длинную реплику по словам с помощью тега %N и предупреждает, если строк больше 4."""
@@ -182,6 +198,8 @@ def build_file(json_path: Path, speaker_dict: dict[str, str], untranslated_speak
             orig_text = b["original"]
             if orig_text.endswith("%K%P") and not trans.endswith("%K%P"):
                 trans += "%K%P"
+
+            trans = fix_quote_punctuation(trans)
 
             if AUTO_WRAP:
                 trans = wrap_dialogue(trans, MAX_LINE_LEN, b_idx)

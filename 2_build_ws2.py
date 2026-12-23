@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 import json
+import re
 import struct
 import textwrap
 from pathlib import Path
@@ -18,6 +19,8 @@ ENCRYPT_ROL2 = True
 MAX_LINE_LEN = 46
 MAX_LINES_PER_BOX = 4
 AUTO_WRAP = True
+
+CHAR_BLOCK = re.compile(rb"char\x00([^\x00]*)\x00")
 
 
 def wrap_dialogue(text: str, max_len: int, block_idx: int = 0) -> str:
@@ -98,16 +101,42 @@ def find_safe_pointers(data: bytes, protected: list[tuple[int, int]]) -> list[in
     return sorted(pointers)
 
 
-def encode_game_text(text: str) -> bytes:
-    """Кодирует строку в cp1251 с безопасной заменой редких символов."""
+def encode_game_text(text: str, context: str = "") -> bytes:
+    """Кодирует строку в cp1251 с нормализацией типографики и строгой проверкой нечитаемых символов."""
     normalized = (
         text.replace("—", "-")
             .replace("–", "-")
             .replace("«", '"')
             .replace("»", '"')
+            .replace("“", '"')
+            .replace("”", '"')
+            .replace("‘", "'")
+            .replace("’", "'")
             .replace("…", "...")
+            .replace("\u00a0", " ")
+            .replace("\u2009", " ")
+            .replace("\u202f", " ")
     )
-    return normalized.encode(GAME_ENCODING, errors="replace")
+    try:
+        return normalized.encode(GAME_ENCODING, errors="strict")
+    except UnicodeEncodeError as exc:
+        bad_char = normalized[exc.start:exc.end]
+        print(f"  [!] Символ вне {GAME_ENCODING} ({context}): {bad_char!r} (U+{ord(bad_char[0]):04X}) -> заменён на '?'")
+        return normalized.encode(GAME_ENCODING, errors="replace")
+
+
+def verify_built_ws2(raw_plain: bytes, built_plain: bytes, expected_blocks: int, ws2_name: str) -> bool:
+    """Самопроверка целостности собранного .ws2 до шифрования."""
+    actual_blocks = len(CHAR_BLOCK.findall(built_plain))
+    if actual_blocks != expected_blocks:
+        print(f"[Ошибка проверки] {ws2_name}: число блоков char\\0 не совпадает ({actual_blocks} != {expected_blocks})")
+        return False
+
+    if len(built_plain) < 16 or built_plain[:8] != raw_plain[:8]:
+        print(f"[Ошибка проверки] {ws2_name}: повреждён заголовок файла")
+        return False
+
+    return True
 
 
 def build_file(json_path: Path, speaker_dict: dict[str, str], untranslated_speakers: set[str]):
@@ -128,6 +157,7 @@ def build_file(json_path: Path, speaker_dict: dict[str, str], untranslated_speak
     translated_count = 0
 
     for b in blocks:
+        b_idx = b["index"]
         p_start = b["payload_offset"]
         p_end = p_start + b["payload_length"]
         protected_ranges.append((b["char_offset"], p_end + 1))
@@ -142,7 +172,7 @@ def build_file(json_path: Path, speaker_dict: dict[str, str], untranslated_speak
                 protected_ranges.append((lc_off, name_end + 1))
                 ru_speaker = (speaker_dict.get(speaker) or "").strip()
                 if ru_speaker:
-                    replacements.append((name_start, name_end, encode_game_text(ru_speaker)))
+                    replacements.append((name_start, name_end, encode_game_text(ru_speaker, f"{ws2_name} имя {speaker}")))
                 else:
                     untranslated_speakers.add(speaker)
 
@@ -154,15 +184,16 @@ def build_file(json_path: Path, speaker_dict: dict[str, str], untranslated_speak
                 trans += "%K%P"
 
             if AUTO_WRAP:
-                trans = wrap_dialogue(trans, MAX_LINE_LEN, b["index"])
+                trans = wrap_dialogue(trans, MAX_LINE_LEN, b_idx)
             else:
                 trans = trans.replace("\\n", " ").replace("\n", " ")
 
-            replacements.append((p_start, p_end, encode_game_text(trans)))
+            replacements.append((p_start, p_end, encode_game_text(trans, f"{ws2_name} блок #{b_idx}")))
             translated_count += 1
 
     # 3. Варианты выбора (опкод 0x0F)
     for ch in choices:
+        c_idx = ch.get("index", 0)
         c_start = ch["payload_offset"]
         c_end = c_start + ch["payload_length"]
         protected_ranges.append((c_start, c_end + 1))
@@ -170,7 +201,7 @@ def build_file(json_path: Path, speaker_dict: dict[str, str], untranslated_speak
         c_trans = (ch.get("translation") or "").strip()
         if c_trans:
             c_clean = " ".join(c_trans.replace("\\n", " ").replace("\n", " ").replace("%N", " ").split())
-            replacements.append((c_start, c_end, encode_game_text(c_clean)))
+            replacements.append((c_start, c_end, encode_game_text(c_clean, f"{ws2_name} выбор #{c_idx}")))
             translated_count += 1
 
     if translated_count == 0:
@@ -178,6 +209,13 @@ def build_file(json_path: Path, speaker_dict: dict[str, str], untranslated_speak
         return
 
     replacements.sort(key=lambda r: r[0])
+
+    # Проверка отсутствия наложения диапазонов замен
+    for i in range(1, len(replacements)):
+        if replacements[i][0] < replacements[i - 1][1]:
+            print(f"[Ошибка] {ws2_name}: пересечение смещений при сборке!")
+            return
+
     ptr_locs = find_safe_pointers(raw, protected_ranges)
 
     def remap_offset(old_off: int) -> int:
@@ -189,10 +227,16 @@ def build_file(json_path: Path, speaker_dict: dict[str, str], untranslated_speak
                 break
         return old_off + delta
 
+    file_size_delta = sum(len(r_bytes) - (r_end - r_start) for r_start, r_end, r_bytes in replacements)
+    expected_final_size = len(raw) + file_size_delta
+
     patched_raw = bytearray(raw)
     for p_pos in ptr_locs:
         old_target = struct.unpack_from("<I", raw, p_pos)[0]
         new_target = remap_offset(old_target)
+        if not (0 <= new_target < expected_final_size):
+            print(f"[Ошибка проверки] {ws2_name}: указатель на 0x{p_pos:X} вышел за пределы файла ({new_target})")
+            return
         struct.pack_into("<I", patched_raw, p_pos, new_target)
 
     out_buf = bytearray()
@@ -203,21 +247,23 @@ def build_file(json_path: Path, speaker_dict: dict[str, str], untranslated_speak
         cursor = r_end
     out_buf.extend(patched_raw[cursor:])
 
+    if not verify_built_ws2(raw, bytes(out_buf), len(blocks), ws2_name):
+        return
+
     # Шифруем готовый .ws2 циклическим сдвигом влево на 2 бита (ROL 2)
     if ENCRYPT_ROL2:
-        out_buf = bytes(((b << 2) & 0xFF) | (b >> 6) for b in out_buf)
+        final_bytes = bytes(((b << 2) & 0xFF) | (b >> 6) for b in out_buf)
+    else:
+        final_bytes = bytes(out_buf)
 
     out_path = READY_DIR / ws2_name
-    if out_path.is_file():
-        ready_mtime = out_path.stat().st_mtime
-        speakers_mtime = SPEAKERS_FILE.stat().st_mtime if SPEAKERS_FILE.is_file() else 0
-        if json_path.stat().st_mtime <= ready_mtime and speakers_mtime <= ready_mtime:
-            print(f"[Без изменений] {ws2_name} актуален")
-            return
+    if out_path.is_file() and out_path.read_bytes() == final_bytes:
+        print(f"[Без изменений] {ws2_name} актуален")
+        return
 
-    out_path.write_bytes(out_buf)
+    out_path.write_bytes(final_bytes)
     total_items = len(blocks) + len(choices)
-    print(f"Собран: {ws2_name} (строк: {translated_count}/{total_items}, размер: {len(out_buf)} байт)")
+    print(f"Собран: {ws2_name} (строк: {translated_count}/{total_items}, размер: {len(final_bytes)} байт)")
 
 
 def main():

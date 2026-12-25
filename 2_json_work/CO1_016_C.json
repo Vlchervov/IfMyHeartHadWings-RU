@@ -1,0 +1,91 @@
+{
+  "source_file": "CO1_016_C.ws2",
+  "source_size": 1188,
+  "block_count": 7,
+  "blocks": [
+    {
+      "index": 1,
+      "char_offset": 27,
+      "payload_offset": 32,
+      "payload_length": 2,
+      "speaker": null,
+      "lc_offset": null,
+      "original": "%P",
+      "translation": "%P",
+      "codec": "utf-8",
+      "payload_base64": "JVA="
+    },
+    {
+      "index": 2,
+      "char_offset": 48,
+      "payload_offset": 53,
+      "payload_length": 18,
+      "speaker": "Aoi",
+      "lc_offset": 36,
+      "original": "'No, I don't.'%K%P",
+      "translation": "«Нет, что ты».%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J05vLCBJIGRvbid0LiclSyVQ"
+    },
+    {
+      "index": 3,
+      "char_offset": 287,
+      "payload_offset": 292,
+      "payload_length": 69,
+      "speaker": null,
+      "lc_offset": null,
+      "original": "Without thinking, I bluntly reply and Amane seems a\\nlittle hurt.%K%P",
+      "translation": "Я отвечаю не подумав, и Аманэ выглядит слегка задетой.%K%P",
+      "codec": "utf-8",
+      "payload_base64": "V2l0aG91dCB0aGlua2luZywgSSBibHVudGx5IHJlcGx5IGFuZCBBbWFuZSBzZWVtcyBhXG5saXR0bGUgaHVydC4lSyVQ"
+    },
+    {
+      "index": 4,
+      "char_offset": 409,
+      "payload_offset": 414,
+      "payload_length": 56,
+      "speaker": "Aoi",
+      "lc_offset": 397,
+      "original": "'Ah... Well I don't 'like' you in that way, I mean!'%K%P",
+      "translation": "«Ах... Я не влюблён в тебя в этом смысле!»%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J0FoLi4uIFdlbGwgSSBkb24ndCAnbGlrZScgeW91IGluIHRoYXQgd2F5LCBJIG1lYW4hJyVLJVA="
+    },
+    {
+      "index": 5,
+      "char_offset": 484,
+      "payload_offset": 489,
+      "payload_length": 61,
+      "speaker": "Aoi",
+      "lc_offset": 472,
+      "original": "'I like being around you, and I like you in that\\nsense!'%K%P",
+      "translation": "«Мне нравится проводить с тобой время, вот в этом смысле ты мне нравишься!»%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J0kgbGlrZSBiZWluZyBhcm91bmQgeW91LCBhbmQgSSBsaWtlIHlvdSBpbiB0aGF0XG5zZW5zZSEnJUslUA=="
+    },
+    {
+      "index": 6,
+      "char_offset": 766,
+      "payload_offset": 771,
+      "payload_length": 73,
+      "speaker": null,
+      "lc_offset": null,
+      "original": "As I hastily try to clarify things, Amane looks like\\nshe's relieved.%K%P",
+      "translation": "Я спешу всё объяснить, и Аманэ, похоже, успокаивается.%K%P",
+      "codec": "utf-8",
+      "payload_base64": "QXMgSSBoYXN0aWx5IHRyeSB0byBjbGFyaWZ5IHRoaW5ncywgQW1hbmUgbG9va3MgbGlrZVxuc2hlJ3MgcmVsaWV2ZWQuJUslUA=="
+    },
+    {
+      "index": 7,
+      "char_offset": 1109,
+      "payload_offset": 1114,
+      "payload_length": 53,
+      "speaker": "Amane",
+      "lc_offset": 1095,
+      "original": "'Me too. I like you, Aoi, and everyone else too.'%K%P",
+      "translation": "«И ты мне нравишься, Аой. И остальные тоже».%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J01lIHRvby4gSSBsaWtlIHlvdSwgQW9pLCBhbmQgZXZlcnlvbmUgZWxzZSB0b28uJyVLJVA="
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "source_file": "CO1_018_A.ws2",
+  "source_size": 3597,
+  "block_count": 12,
+  "blocks": [
+    {
+      "index": 1,
+      "char_offset": 274,
+      "payload_offset": 279,
+      "payload_length": 2,
+      "speaker": null,
+      "lc_offset": null,
+      "original": "%P",
+      "translation": "%P",
+      "codec": "utf-8",
+      "payload_base64": "JVA="
+    },
+    {
+      "index": 2,
+      "char_offset": 295,
+      "payload_offset": 300,
+      "payload_length": 27,
+      "speaker": "Aoi",
+      "lc_offset": 283,
+      "original": "'......Maybe Kotori's.'%K%P",
+      "translation": "«Наверное, Котори».%K%P",
+      "codec": "utf-8",
+      "payload_base64": "Jy4uLi4uLk1heWJlIEtvdG9yaSdzLiclSyVQ"
+    },
+    {
+      "index": 3,
+      "char_offset": 605,
+      "payload_offset": 610,
+      "payload_length": 15,
+      "speaker": "Kotori",
+      "lc_offset": 590,
+      "original": "'......!!?'%K%P",
+      "translation": "«...!!?»%K%P",
+      "codec": "utf-8",
+      "payload_base64": "Jy4uLi4uLiEhPyclSyVQ"
+    },
+    {
+      "index": 4,
+      "char_offset": 633,
+      "payload_offset": 638,
+      "payload_length": 53,
+      "speaker": null,
+      "lc_offset": null,
+      "original": "Kotori is stunned, and instantly goes bright red.%K%P",
+      "translation": "Котори застыла и тут же покраснела.%K%P",
+      "codec": "utf-8",
+      "payload_base64": "S290b3JpIGlzIHN0dW5uZWQsIGFuZCBpbnN0YW50bHkgZ29lcyBicmlnaHQgcmVkLiVLJVA="
+    },
+    {
+      "index": 5,
+      "char_offset": 1166,
+      "payload_offset": 1171,
+      "payload_length": 79,
+      "speaker": "Amane",
+      "lc_offset": 1152,
+      "original": "'That's great, isn't it, Kotori? Aoi had something\\nnice to say about you.'%K%P",
+      "translation": "«Здорово, правда, Котори? Аой сказал о тебе кое-что приятное».%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J1RoYXQncyBncmVhdCwgaXNuJ3QgaXQsIEtvdG9yaT8gQW9pIGhhZCBzb21ldGhpbmdcbm5pY2UgdG8gc2F5IGFib3V0IHlvdS4nJUslUA=="
+    },
+    {
+      "index": 6,
+      "char_offset": 1724,
+      "payload_offset": 1729,
+      "payload_length": 59,
+      "speaker": "Ageha",
+      "lc_offset": 1710,
+      "original": "'Can't do much about that, Kotori is cute,\\nafter all.'%K%P",
+      "translation": "«Ну а что поделать? Котори ведь такая милая».%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J0Nhbid0IGRvIG11Y2ggYWJvdXQgdGhhdCwgS290b3JpIGlzIGN1dGUsXG5hZnRlciBhbGwuJyVLJVA="
+    },
+    {
+      "index": 7,
+      "char_offset": 2263,
+      "payload_offset": 2268,
+      "payload_length": 57,
+      "speaker": "Kotori",
+      "lc_offset": 2248,
+      "original": "'Ahh...... Umm... Don't give me that lecherous look!'%K%P",
+      "translation": "«А-а... Эм... Не смотри на меня такими глазами!»%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J0FoaC4uLi4uLiBVbW0uLi4gRG9uJ3QgZ2l2ZSBtZSB0aGF0IGxlY2hlcm91cyBsb29rISclSyVQ"
+    },
+    {
+      "index": 8,
+      "char_offset": 2339,
+      "payload_offset": 2344,
+      "payload_length": 39,
+      "speaker": "Aoi",
+      "lc_offset": 2327,
+      "original": "'What sort of a response is that!?'%K%P",
+      "translation": "«И что это за реакция?!»%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J1doYXQgc29ydCBvZiBhIHJlc3BvbnNlIGlzIHRoYXQhPyclSyVQ"
+    },
+    {
+      "index": 9,
+      "char_offset": 2391,
+      "payload_offset": 2396,
+      "payload_length": 63,
+      "speaker": null,
+      "lc_offset": null,
+      "original": "So, I praise her but I'm in a worse position than\\nbefore!?%K%P",
+      "translation": "Похвалил её, а сам оказался в проигрыше?!%K%P",
+      "codec": "utf-8",
+      "payload_base64": "U28sIEkgcHJhaXNlIGhlciBidXQgSSdtIGluIGEgd29yc2UgcG9zaXRpb24gdGhhblxuYmVmb3JlIT8lSyVQ"
+    },
+    {
+      "index": 10,
+      "char_offset": 2933,
+      "payload_offset": 2938,
+      "payload_length": 72,
+      "speaker": "Ageha",
+      "lc_offset": 2919,
+      "original": "'Well, well, I think that Kotori is just hiding her\\nembarrassment!'%K%P",
+      "translation": "«Ну-ну, думаю, Котори просто смущается!»%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J1dlbGwsIHdlbGwsIEkgdGhpbmsgdGhhdCBLb3RvcmkgaXMganVzdCBoaWRpbmcgaGVyXG5lbWJhcnJhc3NtZW50ISclSyVQ"
+    },
+    {
+      "index": 11,
+      "char_offset": 3485,
+      "payload_offset": 3490,
+      "payload_length": 15,
+      "speaker": "Kotori",
+      "lc_offset": 3470,
+      "original": "'Uhh......'%K%P",
+      "translation": "«Э-э...»%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J1VoaC4uLi4uLiclSyVQ"
+    },
+    {
+      "index": 12,
+      "char_offset": 3513,
+      "payload_offset": 3518,
+      "payload_length": 54,
+      "speaker": null,
+      "lc_offset": null,
+      "original": "Kotori's bright red face looks down at the ground.%K%P",
+      "translation": "Котори, вся красная, опустила взгляд в пол.%K%P",
+      "codec": "utf-8",
+      "payload_base64": "S290b3JpJ3MgYnJpZ2h0IHJlZCBmYWNlIGxvb2tzIGRvd24gYXQgdGhlIGdyb3VuZC4lSyVQ"
+    }
+  ]
+}

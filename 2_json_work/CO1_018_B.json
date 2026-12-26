@@ -1,0 +1,151 @@
+{
+  "source_file": "CO1_018_B.ws2",
+  "source_size": 2486,
+  "block_count": 12,
+  "blocks": [
+    {
+      "index": 1,
+      "char_offset": 269,
+      "payload_offset": 274,
+      "payload_length": 2,
+      "speaker": null,
+      "lc_offset": null,
+      "original": "%P",
+      "translation": "%P",
+      "codec": "utf-8",
+      "payload_base64": "JVA="
+    },
+    {
+      "index": 2,
+      "char_offset": 290,
+      "payload_offset": 295,
+      "payload_length": 24,
+      "speaker": "Aoi",
+      "lc_offset": 278,
+      "original": "'......Maybe Ageha.'%K%P",
+      "translation": "«...Наверное, Агэха».%K%P",
+      "codec": "utf-8",
+      "payload_base64": "Jy4uLi4uLk1heWJlIEFnZWhhLiclSyVQ"
+    },
+    {
+      "index": 3,
+      "char_offset": 493,
+      "payload_offset": 498,
+      "payload_length": 34,
+      "speaker": "Ageha",
+      "lc_offset": 479,
+      "original": "'......Something seems weird.'%K%P",
+      "translation": "«...Что-то тут не так».%K%P",
+      "codec": "utf-8",
+      "payload_base64": "Jy4uLi4uLlNvbWV0aGluZyBzZWVtcyB3ZWlyZC4nJUslUA=="
+    },
+    {
+      "index": 4,
+      "char_offset": 546,
+      "payload_offset": 551,
+      "payload_length": 10,
+      "speaker": "Aoi",
+      "lc_offset": 534,
+      "original": "'Huh?'%K%P",
+      "translation": "«А?»%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J0h1aD8nJUslUA=="
+    },
+    {
+      "index": 5,
+      "char_offset": 735,
+      "payload_offset": 740,
+      "payload_length": 82,
+      "speaker": "Ageha",
+      "lc_offset": 721,
+      "original": "'Aoi wouldn't normally do something like praise a\\ngirl's swimwear so easily.'%K%P",
+      "translation": "«Аой обычно не стал бы так запросто хвалить купальник девушки».%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J0FvaSB3b3VsZG4ndCBub3JtYWxseSBkbyBzb21ldGhpbmcgbGlrZSBwcmFpc2UgYVxuZ2lybCdzIHN3aW13ZWFyIHNvIGVhc2lseS4nJUslUA=="
+    },
+    {
+      "index": 6,
+      "char_offset": 836,
+      "payload_offset": 841,
+      "payload_length": 94,
+      "speaker": "Aoi",
+      "lc_offset": 824,
+      "original": "'...... I've never praised something like that before.\\nI don't know anything about that.'%K%P",
+      "translation": "«...Я раньше никого так не хвалил. Да и в купальниках ничего не понимаю».%K%P",
+      "codec": "utf-8",
+      "payload_base64": "Jy4uLi4uLiBJJ3ZlIG5ldmVyIHByYWlzZWQgc29tZXRoaW5nIGxpa2UgdGhhdCBiZWZvcmUuXG5JIGRvbid0IGtub3cgYW55dGhpbmcgYWJvdXQgdGhhdC4nJUslUA=="
+    },
+    {
+      "index": 7,
+      "char_offset": 1109,
+      "payload_offset": 1114,
+      "payload_length": 68,
+      "speaker": "Ageha",
+      "lc_offset": 1095,
+      "original": "'That can't be true! As a test, try praising Amane's\\nswimsuit!'%K%P",
+      "translation": "«Не может быть! Для проверки попробуй похвалить купальник Аманэ!»%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J1RoYXQgY2FuJ3QgYmUgdHJ1ZSEgQXMgYSB0ZXN0LCB0cnkgcHJhaXNpbmcgQW1hbmUnc1xuc3dpbXN1aXQhJyVLJVA="
+    },
+    {
+      "index": 8,
+      "char_offset": 1425,
+      "payload_offset": 1430,
+      "payload_length": 52,
+      "speaker": "Aoi",
+      "lc_offset": 1413,
+      "original": "'Uh...... umm...... It really suits you, Amane.'%K%P",
+      "translation": "«Эм... Ну... Тебе очень идёт, Аманэ».%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J1VoLi4uLi4uIHVtbS4uLi4uLiBJdCByZWFsbHkgc3VpdHMgeW91LCBBbWFuZS4nJUslUA=="
+    },
+    {
+      "index": 9,
+      "char_offset": 1748,
+      "payload_offset": 1753,
+      "payload_length": 13,
+      "speaker": "Amane",
+      "lc_offset": 1734,
+      "original": "'Thanks.'%K%P",
+      "translation": "«Спасибо».%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J1RoYW5rcy4nJUslUA=="
+    },
+    {
+      "index": 10,
+      "char_offset": 2058,
+      "payload_offset": 2063,
+      "payload_length": 90,
+      "speaker": "Ageha",
+      "lc_offset": 2044,
+      "original": "'See, he's totally embarrassed! Why weren't you\\nembarrassed when you said it to me!?'%K%P",
+      "translation": "«Видишь, он весь смутился! А когда ты мне это говорил, почему не смущался?!»%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J1NlZSwgaGUncyB0b3RhbGx5IGVtYmFycmFzc2VkISBXaHkgd2VyZW4ndCB5b3VcbmVtYmFycmFzc2VkIHdoZW4geW91IHNhaWQgaXQgdG8gbWUhPyclSyVQ"
+    },
+    {
+      "index": 11,
+      "char_offset": 2167,
+      "payload_offset": 2172,
+      "payload_length": 53,
+      "speaker": "Aoi",
+      "lc_offset": 2155,
+      "original": "'I don't know! Because we're childhood friends!?'%K%P",
+      "translation": "«Не знаю! Мы же друзья детства, вот и всё?!»%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J0kgZG9uJ3Qga25vdyEgQmVjYXVzZSB3ZSdyZSBjaGlsZGhvb2QgZnJpZW5kcyE/JyVLJVA="
+    },
+    {
+      "index": 12,
+      "char_offset": 2399,
+      "payload_offset": 2404,
+      "payload_length": 57,
+      "speaker": "Ageha",
+      "lc_offset": 2385,
+      "original": "'Uh...... being childhood friends can be a drawback.'%K%P",
+      "translation": "«Эм... И всё-таки у дружбы с детства есть свои минусы».%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J1VoLi4uLi4uIGJlaW5nIGNoaWxkaG9vZCBmcmllbmRzIGNhbiBiZSBhIGRyYXdiYWNrLiclSyVQ"
+    }
+  ]
+}

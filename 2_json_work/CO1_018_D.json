@@ -1,0 +1,115 @@
+{
+  "source_file": "CO1_018_D.ws2",
+  "source_size": 2458,
+  "block_count": 9,
+  "blocks": [
+    {
+      "index": 1,
+      "char_offset": 48,
+      "payload_offset": 53,
+      "payload_length": 2,
+      "speaker": null,
+      "lc_offset": null,
+      "original": "%P",
+      "translation": "%P",
+      "codec": "utf-8",
+      "payload_base64": "JVA="
+    },
+    {
+      "index": 2,
+      "char_offset": 69,
+      "payload_offset": 74,
+      "payload_length": 44,
+      "speaker": "Aoi",
+      "lc_offset": 57,
+      "original": "'...... I don't really have a favorite.'%K%P",
+      "translation": "«...Да у меня нет особых предпочтений».%K%P",
+      "codec": "utf-8",
+      "payload_base64": "Jy4uLi4uLiBJIGRvbid0IHJlYWxseSBoYXZlIGEgZmF2b3JpdGUuJyVLJVA="
+    },
+    {
+      "index": 3,
+      "char_offset": 592,
+      "payload_offset": 597,
+      "payload_length": 20,
+      "speaker": "Ageha",
+      "lc_offset": 578,
+      "original": "'What the hell?'%K%P",
+      "translation": "«Да что за чёрт?!»%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J1doYXQgdGhlIGhlbGw/JyVLJVA="
+    },
+    {
+      "index": 4,
+      "char_offset": 1090,
+      "payload_offset": 1095,
+      "payload_length": 10,
+      "speaker": "Kotori",
+      "lc_offset": 1075,
+      "original": "'Huh?'%K%P",
+      "translation": "«А?»%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J0h1aD8nJUslUA=="
+    },
+    {
+      "index": 5,
+      "char_offset": 1575,
+      "payload_offset": 1580,
+      "payload_length": 12,
+      "speaker": "Amane",
+      "lc_offset": 1561,
+      "original": "'......'%K%P",
+      "translation": "«...»%K%P",
+      "codec": "utf-8",
+      "payload_base64": "Jy4uLi4uLiclSyVQ"
+    },
+    {
+      "index": 6,
+      "char_offset": 1600,
+      "payload_offset": 1605,
+      "payload_length": 54,
+      "speaker": null,
+      "lc_offset": null,
+      "original": "Everyone all started complaining at the same time.%K%P",
+      "translation": "Все разом принялись возмущаться.%K%P",
+      "codec": "utf-8",
+      "payload_base64": "RXZlcnlvbmUgYWxsIHN0YXJ0ZWQgY29tcGxhaW5pbmcgYXQgdGhlIHNhbWUgdGltZS4lSyVQ"
+    },
+    {
+      "index": 7,
+      "char_offset": 1673,
+      "payload_offset": 1678,
+      "payload_length": 108,
+      "speaker": "Aoi",
+      "lc_offset": 1661,
+      "original": "'No, that's not it! Everyone's swimwear suits them,\\nso it's hard to say which is the best, that's all!'%K%P",
+      "translation": "«Нет, вы не так поняли! Всем идут их купальники, поэтому трудно сказать, чей лучше! Вот и всё!»%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J05vLCB0aGF0J3Mgbm90IGl0ISBFdmVyeW9uZSdzIHN3aW13ZWFyIHN1aXRzIHRoZW0sXG5zbyBpdCdzIGhhcmQgdG8gc2F5IHdoaWNoIGlzIHRoZSBiZXN0LCB0aGF0J3MgYWxsISclSyVQ"
+    },
+    {
+      "index": 8,
+      "char_offset": 2256,
+      "payload_offset": 2261,
+      "payload_length": 96,
+      "speaker": "Ageha",
+      "lc_offset": 2242,
+      "original": "'Sorry for asking such a weird question.\\nThat question was a little too much for you, Aoi.'%K%P",
+      "translation": "«Прости, что задала такой странный вопрос. Для тебя это, наверное, было чересчур, Аой».%K%P",
+      "codec": "utf-8",
+      "payload_base64": "J1NvcnJ5IGZvciBhc2tpbmcgc3VjaCBhIHdlaXJkIHF1ZXN0aW9uLlxuVGhhdCBxdWVzdGlvbiB3YXMgYSBsaXR0bGUgdG9vIG11Y2ggZm9yIHlvdSwgQW9pLiclSyVQ"
+    },
+    {
+      "index": 9,
+      "char_offset": 2365,
+      "payload_offset": 2370,
+      "payload_length": 63,
+      "speaker": null,
+      "lc_offset": null,
+      "original": "she said to me, as if pitying me. I feel like I\\nmessed up.%K%P",
+      "translation": "сказала она, словно жалея меня. Кажется, я всё испортил.%K%P",
+      "codec": "utf-8",
+      "payload_base64": "c2hlIHNhaWQgdG8gbWUsIGFzIGlmIHBpdHlpbmcgbWUuIEkgZmVlbCBsaWtlIElcbm1lc3NlZCB1cC4lSyVQ"
+    }
+  ]
+}

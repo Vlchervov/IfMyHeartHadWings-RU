@@ -63,7 +63,7 @@ def extract_speakers(data: bytes) -> dict[int, tuple[str, int]]:
 
 
 def extract_choices(data: bytes) -> list[dict]:
-    """Находит варианты выбора в опкоде 0x0F движка AdvHD."""
+    """Находит варианты выбора в опкоде 0x0F движка AdvHD (внешние скрипты и внутренние прыжки)."""
     choices = []
     size = len(data)
     for pos in range(16, size - 16):
@@ -77,7 +77,6 @@ def extract_choices(data: bytes) -> list[dict]:
         parsed = []
         valid = True
         for idx in range(1, count + 1):
-            # Формат пункта выбора в AdvHD: <id:2B> <text\0> <type:1B> <jump_type:1B> <target_script\0>
             if cur + 4 >= size:
                 valid = False
                 break
@@ -91,11 +90,24 @@ def extract_choices(data: bytes) -> list[dict]:
                 valid = False
                 break
 
-            scr_start = text_end + 5
-            scr_end = data.find(b"\x00", scr_start)
-            if scr_end <= scr_start or scr_end - scr_start > 32:
+            if text_end + 7 > size:
                 valid = False
                 break
+
+            # Внутренний прыжок 0x06 может стоять через 1 байт (text_end + 2) или через 3 байта (text_end + 4)
+            if data[text_end + 2] == 0x06:
+                next_cur = text_end + 7
+            elif text_end + 9 <= size and data[text_end + 4] == 0x06:
+                next_cur = text_end + 9
+            else:
+                # Переход на внешний скрипт: <type:1B> <jump_type:1B> <pad:2B> <target_script\0>
+                scr_start = text_end + 5
+                scr_end = data.find(b"\x00", scr_start)
+                if scr_end <= scr_start or scr_end - scr_start > 32:
+                    valid = False
+                    break
+                next_cur = scr_end + 1
+
 
             text, codec = decode_bytes(raw_text)
             parsed.append({
@@ -106,7 +118,7 @@ def extract_choices(data: bytes) -> list[dict]:
                 "translation": "",
                 "codec": codec,
             })
-            cur = scr_end + 1
+            cur = next_cur
 
         if valid and len(parsed) == count:
             choices.extend(parsed)

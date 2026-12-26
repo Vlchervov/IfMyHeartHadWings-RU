@@ -47,7 +47,7 @@
       "speaker": "Hat",
       "lc_offset": 1197,
       "original": "'Quack Quack'%K%P",
-      "translation": "«Кря-кря!».%K%P",
+      "translation": "«Кря-кря!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1F1YWNrIFF1YWNrJyVLJVA="
     },
@@ -71,7 +71,7 @@
       "speaker": "Hat",
       "lc_offset": 1628,
       "original": "'Quack! Quack!'%K%P",
-      "translation": "«Кря! Кря!».%K%P",
+      "translation": "«Кря! Кря!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1F1YWNrISBRdWFjayEnJUslUA=="
     },
@@ -131,7 +131,7 @@
       "speaker": "Hat",
       "lc_offset": 3040,
       "original": "'Quack!'%K%P",
-      "translation": "«Кря!».%K%P",
+      "translation": "«Кря!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1F1YWNrISclSyVQ"
     },
@@ -143,7 +143,7 @@
       "speaker": "Kanako",
       "lc_offset": 3230,
       "original": "'OK, OK, you want a wash. Let's go!'%K%P",
-      "translation": "«Ладно, ладно, хочешь помыться. Пойдём!».%K%P",
+      "translation": "«Ладно, ладно, хочешь помыться. Пойдём!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J09LLCBPSywgeW91IHdhbnQgYSB3YXNoLiBMZXQncyBnbyEnJUslUA=="
     },
@@ -155,7 +155,7 @@
       "speaker": "Hat",
       "lc_offset": 3479,
       "original": "'Quack!'%K%P",
-      "translation": "«Кря!».%K%P",
+      "translation": "«Кря!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1F1YWNrISclSyVQ"
     },
@@ -179,7 +179,7 @@
       "speaker": "Hat",
       "lc_offset": 3907,
       "original": "'Quack, Quack!'%K%P",
-      "translation": "«Кря-кря!».%K%P",
+      "translation": "«Кря-кря!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1F1YWNrLCBRdWFjayEnJUslUA=="
     },
@@ -191,7 +191,7 @@
       "speaker": "Kanako",
       "lc_offset": 4114,
       "original": "'......Hmm?'%K%P",
-      "translation": "«...М-м?».%K%P",
+      "translation": "«...М-м?»%K%P",
       "codec": "utf-8",
       "payload_base64": "Jy4uLi4uLkhtbT8nJUslUA=="
     },
@@ -203,7 +203,7 @@
       "speaker": "Kanako",
       "lc_offset": 4311,
       "original": "'Hey, senior Hat. What's that?'%K%P",
-      "translation": "«Эй, сэмпай Хат. Что это?».%K%P",
+      "translation": "«Эй, сэмпай Хат. Что это?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0hleSwgc2VuaW9yIEhhdC4gV2hhdCdzIHRoYXQ/JyVLJVA="
     },
@@ -215,7 +215,7 @@
       "speaker": "Hat",
       "lc_offset": 4522,
       "original": "'Quack?'%K%P",
-      "translation": "«Кря?».%K%P",
+      "translation": "«Кря?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1F1YWNrPyclSyVQ"
     },
@@ -239,7 +239,7 @@
       "speaker": "Kotori",
       "lc_offset": 5009,
       "original": "'......Doesn't it seem faintly purple?'%K%P",
-      "translation": "«...Оно будто слегка фиолетовое, да?».%K%P",
+      "translation": "«...Оно будто слегка фиолетовое, да?»%K%P",
       "codec": "utf-8",
       "payload_base64": "Jy4uLi4uLkRvZXNuJ3QgaXQgc2VlbSBmYWludGx5IHB1cnBsZT8nJUslUA=="
     },
@@ -263,7 +263,7 @@
       "speaker": "Ageha",
       "lc_offset": 5162,
       "original": "'East!'%K%P",
-      "translation": "«Восток!».%K%P",
+      "translation": "«Восток!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0Vhc3QhJyVLJVA="
     },
@@ -311,7 +311,7 @@
       "speaker": "Ageha",
       "lc_offset": 5768,
       "original": "'This is a sign...... isn't it?'%K%P",
-      "translation": "«Это знак... да?».%K%P",
+      "translation": "«Это знак... да?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1RoaXMgaXMgYSBzaWduLi4uLi4uIGlzbid0IGl0PyclSyVQ"
     },
@@ -359,7 +359,7 @@
       "speaker": "Kotori",
       "lc_offset": 6537,
       "original": "'The air temperature is 25 degrees centigrade.\\nThat's 3 degrees lower than yesterday!'%K%P",
-      "translation": "«Температура воздуха — 25 градусов. На три градуса ниже, чем вчера!».%K%P",
+      "translation": "«Температура воздуха — 25 градусов. На три градуса ниже, чем вчера!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1RoZSBhaXIgdGVtcGVyYXR1cmUgaXMgMjUgZGVncmVlcyBjZW50aWdyYWRlLlxuVGhhdCdzIDMgZGVncmVlcyBsb3dlciB0aGFuIHllc3RlcmRheSEnJUslUA=="
     },
@@ -455,7 +455,7 @@
       "speaker": "Kotori",
       "lc_offset": 7578,
       "original": "'Amane!'%K%P",
-      "translation": "«Аманэ!».%K%P",
+      "translation": "«Аманэ!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0FtYW5lISclSyVQ"
     },
@@ -515,7 +515,7 @@
       "speaker": "Ageha",
       "lc_offset": 8381,
       "original": "'Amane?'%K%P",
-      "translation": "«Аманэ?».%K%P",
+      "translation": "«Аманэ?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0FtYW5lPyclSyVQ"
     },
@@ -563,7 +563,7 @@
       "speaker": "Kotori",
       "lc_offset": 9263,
       "original": "'(Y...yes, you're right!)'%K%P",
-      "translation": "«(Д-да, ты прав!)».%K%P",
+      "translation": "«(Д-да, ты прав!)»%K%P",
       "codec": "utf-8",
       "payload_base64": "JyhZLi4ueWVzLCB5b3UncmUgcmlnaHQhKSclSyVQ"
     },
@@ -587,7 +587,7 @@
       "speaker": "Kotori",
       "lc_offset": 9696,
       "original": "'The Morning Glory will definitely be occurring\\ntomorrow morning! That is what we believe!'%K%P",
-      "translation": "«Завтра утром „Утренняя слава“ непременно появится! Мы в это верим!».%K%P",
+      "translation": "«Завтра утром „Утренняя слава“ непременно появится! Мы в это верим!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1RoZSBNb3JuaW5nIEdsb3J5IHdpbGwgZGVmaW5pdGVseSBiZSBvY2N1cnJpbmdcbnRvbW9ycm93IG1vcm5pbmchIFRoYXQgaXMgd2hhdCB3ZSBiZWxpZXZlISclSyVQ"
     },
@@ -599,7 +599,7 @@
       "speaker": "Kotori",
       "lc_offset": 9975,
       "original": "'That is why today, regardless of whose turn it is,\\nwe will all wake up before dawn, and prepare for\\nflight!'%K%P",
-      "translation": "«Поэтому сегодня, независимо от дежурства, все встанем до рассвета и подготовимся к полёту!».%K%P",
+      "translation": "«Поэтому сегодня, независимо от дежурства, все встанем до рассвета и подготовимся к полёту!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1RoYXQgaXMgd2h5IHRvZGF5LCByZWdhcmRsZXNzIG9mIHdob3NlIHR1cm4gaXQgaXMsXG53ZSB3aWxsIGFsbCB3YWtlIHVwIGJlZm9yZSBkYXduLCBhbmQgcHJlcGFyZSBmb3JcbmZsaWdodCEnJUslUA=="
     },
@@ -611,7 +611,7 @@
       "speaker": "Aoi,Ageha",
       "lc_offset": 10462,
       "original": "'Alright!'%K%P",
-      "translation": "«Есть!».%K%P",
+      "translation": "«Есть!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0FscmlnaHQhJyVLJVA="
     },
@@ -659,7 +659,7 @@
       "speaker": "Ageha",
       "lc_offset": 11332,
       "original": "'Roger that.'%K%P",
-      "translation": "«Поняла!».%K%P",
+      "translation": "«Поняла!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1JvZ2VyIHRoYXQuJyVLJVA="
     },
@@ -671,7 +671,7 @@
       "speaker": "Kotori",
       "lc_offset": 11533,
       "original": "'ROGER... Agh!'%K%P",
-      "translation": "«ТАК ТОЧНО... Ай!».%K%P",
+      "translation": "«ТАК ТОЧНО... Ай!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1JPR0VSLi4uIEFnaCEnJUslUA=="
     },
@@ -683,7 +683,7 @@
       "speaker": "Aoi",
       "lc_offset": 11956,
       "original": "'Kotori!'%K%P",
-      "translation": "«Котори!».%K%P",
+      "translation": "«Котори!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0tvdG9yaSEnJUslUA=="
     },
@@ -767,7 +767,7 @@
       "speaker": "Aoi",
       "lc_offset": 13209,
       "original": "'Amane, will you be alright in those clothes?'%K%P",
-      "translation": "«Аманэ, ты не замёрзнешь в такой одежде?».%K%P",
+      "translation": "«Аманэ, ты не замёрзнешь в такой одежде?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0FtYW5lLCB3aWxsIHlvdSBiZSBhbHJpZ2h0IGluIHRob3NlIGNsb3RoZXM/JyVLJVA="
     },
@@ -791,7 +791,7 @@
       "speaker": "Kotori",
       "lc_offset": 13750,
       "original": "'Look lively, Amane! You'll soon be flying above the\\nclouds.'%K%P",
-      "translation": "«Бодрее, Аманэ! Скоро полетишь над облаками!».%K%P",
+      "translation": "«Бодрее, Аманэ! Скоро полетишь над облаками!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0xvb2sgbGl2ZWx5LCBBbWFuZSEgWW91J2xsIHNvb24gYmUgZmx5aW5nIGFib3ZlIHRoZVxuY2xvdWRzLiclSyVQ"
     },
@@ -803,7 +803,7 @@
       "speaker": "Aoi",
       "lc_offset": 13838,
       "original": "'Kotori, you're speaking really loudly. Ageha,\\nhow's the sky?'%K%P",
-      "translation": "«Котори, ты слишком громко говоришь. Агэха, как там небо?».%K%P",
+      "translation": "«Котори, ты слишком громко говоришь. Агэха, как там небо?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0tvdG9yaSwgeW91J3JlIHNwZWFraW5nIHJlYWxseSBsb3VkbHkuIEFnZWhhLFxuaG93J3MgdGhlIHNreT8nJUslUA=="
     },
@@ -959,7 +959,7 @@
       "speaker": "Kotori",
       "lc_offset": 16318,
       "original": "'Amane, what have you been doing since just now?'%K%P",
-      "translation": "«Аманэ, чем ты всё это время занималась?».%K%P",
+      "translation": "«Аманэ, чем ты всё это время занималась?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0FtYW5lLCB3aGF0IGhhdmUgeW91IGJlZW4gZG9pbmcgc2luY2UganVzdCBub3c/JyVLJVA="
     },
@@ -983,7 +983,7 @@
       "speaker": "Kotori",
       "lc_offset": 16772,
       "original": "'We'll be fine, I'm sure it will go well. Here,\\nhave a rice ball, and liven up a bit!'%K%P",
-      "translation": "«Всё будет хорошо, вот увидишь. На, съешь рисовый шарик и взбодрись!».%K%P",
+      "translation": "«Всё будет хорошо, вот увидишь. На, съешь рисовый шарик и взбодрись!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1dlJ2xsIGJlIGZpbmUsIEknbSBzdXJlIGl0IHdpbGwgZ28gd2VsbC4gSGVyZSxcbmhhdmUgYSByaWNlIGJhbGwsIGFuZCBsaXZlbiB1cCBhIGJpdCEnJUslUA=="
     },
@@ -1007,7 +1007,7 @@
       "speaker": "Ageha",
       "lc_offset": 17269,
       "original": "'Aoi, how's it looking?'%K%P",
-      "translation": "«Аой, как там?».%K%P",
+      "translation": "«Аой, как там?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0FvaSwgaG93J3MgaXQgbG9va2luZz8nJUslUA=="
     },
@@ -1067,7 +1067,7 @@
       "speaker": "Amane",
       "lc_offset": 17995,
       "original": "'Aoi, apply the dive breaks!'%K%P",
-      "translation": "«Аой, выпусти воздушные тормоза!».%K%P",
+      "translation": "«Аой, выпусти воздушные тормоза!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0FvaSwgYXBwbHkgdGhlIGRpdmUgYnJlYWtzISclSyVQ"
     },
@@ -1079,7 +1079,7 @@
       "speaker": "Aoi",
       "lc_offset": 18049,
       "original": "'Got it!'%K%P",
-      "translation": "«Понял!».%K%P",
+      "translation": "«Понял!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0dvdCBpdCEnJUslUA=="
     },
@@ -1187,7 +1187,7 @@
       "speaker": "Kotori",
       "lc_offset": 19456,
       "original": "'Look, dawn is breaking!'%K%P",
-      "translation": "«Смотрите, занимается рассвет!».%K%P",
+      "translation": "«Смотрите, занимается рассвет!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0xvb2ssIGRhd24gaXMgYnJlYWtpbmchJyVLJVA="
     },
@@ -1223,7 +1223,7 @@
       "speaker": "Kotori",
       "lc_offset": 20596,
       "original": "'Look at the clouds over there!'%K%P",
-      "translation": "«Вон, посмотрите на облака!».%K%P",
+      "translation": "«Вон, посмотрите на облака!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0xvb2sgYXQgdGhlIGNsb3VkcyBvdmVyIHRoZXJlISclSyVQ"
     },
@@ -1259,7 +1259,7 @@
       "speaker": "Ageha",
       "lc_offset": 21591,
       "original": "'Kotori, prepare for launch!'%K%P",
-      "translation": "«Котори, готовься к запуску!».%K%P",
+      "translation": "«Котори, готовься к запуску!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0tvdG9yaSwgcHJlcGFyZSBmb3IgbGF1bmNoISclSyVQ"
     },
@@ -1271,7 +1271,7 @@
       "speaker": "Kotori",
       "lc_offset": 21907,
       "original": "'Roger!'%K%P",
-      "translation": "«Так точно!».%K%P",
+      "translation": "«Так точно!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1JvZ2VyISclSyVQ"
     },
@@ -1319,7 +1319,7 @@
       "speaker": "Aoi",
       "lc_offset": 23278,
       "original": "'OK. I'll use full rudder from the start!'%K%P",
-      "translation": "«Хорошо. С самого начала буду держать руль направления до упора!».%K%P",
+      "translation": "«Хорошо. С самого начала буду держать руль направления до упора!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J09LLiBJJ2xsIHVzZSBmdWxsIHJ1ZGRlciBmcm9tIHRoZSBzdGFydCEnJUslUA=="
     },
@@ -1403,7 +1403,7 @@
       "speaker": "Ageha",
       "lc_offset": 24637,
       "original": "'The runway is clear!'%K%P",
-      "translation": "«Взлётная полоса свободна!».%K%P",
+      "translation": "«Взлётная полоса свободна!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1RoZSBydW53YXkgaXMgY2xlYXIhJyVLJVA="
     },
@@ -1487,7 +1487,7 @@
       "speaker": "Aoi",
       "lc_offset": 26278,
       "original": "'Launch preparations complete. Here we go, Amane!'%K%P",
-      "translation": "«Подготовка к запуску завершена. Ну что, Аманэ?».%K%P",
+      "translation": "«Подготовка к запуску завершена. Ну что, Аманэ?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0xhdW5jaCBwcmVwYXJhdGlvbnMgY29tcGxldGUuIEhlcmUgd2UgZ28sIEFtYW5lISclSyVQ"
     },
@@ -1535,7 +1535,7 @@
       "speaker": "Ageha",
       "lc_offset": 26795,
       "original": "'Launch preparations complete. Lift it up, Kotori!'%K%P",
-      "translation": "«Подготовка к запуску завершена. Поднимай крыло, Котори!».%K%P",
+      "translation": "«Подготовка к запуску завершена. Поднимай крыло, Котори!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0xhdW5jaCBwcmVwYXJhdGlvbnMgY29tcGxldGUuIExpZnQgaXQgdXAsIEtvdG9yaSEnJUslUA=="
     },
@@ -1595,7 +1595,7 @@
       "speaker": "Ageha",
       "lc_offset": 28634,
       "original": "'It's all up to you, Aoi!'%K%P",
-      "translation": "«Всё в твоих руках, Аой!».%K%P",
+      "translation": "«Всё в твоих руках, Аой!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0l0J3MgYWxsIHVwIHRvIHlvdSwgQW9pISclSyVQ"
     },
@@ -1619,7 +1619,7 @@
       "speaker": "Amane",
       "lc_offset": 30036,
       "original": "'......!'%K%P",
-      "translation": "«...!».%K%P",
+      "translation": "«...!»%K%P",
       "codec": "utf-8",
       "payload_base64": "Jy4uLi4uLiEnJUslUA=="
     },
@@ -1631,7 +1631,7 @@
       "speaker": "Aoi",
       "lc_offset": 30070,
       "original": "'Ugh!'%K%P",
-      "translation": "«Ух!».%K%P",
+      "translation": "«Ух!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1VnaCEnJUslUA=="
     },
@@ -1655,7 +1655,7 @@
       "speaker": "Kotori",
       "lc_offset": 30501,
       "original": "'Are you OK, Aoi, Amane?'%K%P",
-      "translation": "«Аой, Аманэ, вы в порядке?».%K%P",
+      "translation": "«Аой, Аманэ, вы в порядке?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0FyZSB5b3UgT0ssIEFvaSwgQW1hbmU/JyVLJVA="
     },
@@ -1667,7 +1667,7 @@
       "speaker": "Aoi",
       "lc_offset": 30552,
       "original": "'We're OK, we've leveled out!'%K%P",
-      "translation": "«Всё хорошо, выровняли планер!».%K%P",
+      "translation": "«Всё хорошо, выровняли планер!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1dlJ3JlIE9LLCB3ZSd2ZSBsZXZlbGVkIG91dCEnJUslUA=="
     },
@@ -1691,7 +1691,7 @@
       "speaker": "Kotori",
       "lc_offset": 30863,
       "original": "'Roger!'%K%P",
-      "translation": "«Принято!».%K%P",
+      "translation": "«Принято!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1JvZ2VyISclSyVQ"
     },
@@ -1727,7 +1727,7 @@
       "speaker": "Aoi",
       "lc_offset": 32126,
       "original": "'Unnnh...... our airspeed is really fast! We're\\nclimbing much more quickly than usual!!'%K%P",
-      "translation": "«У-уф... Скорость относительно воздуха просто огромная! Мы набираем высоту гораздо быстрее обычного!».%K%P",
+      "translation": "«У-уф... Скорость относительно воздуха просто огромная! Мы набираем высоту гораздо быстрее обычного!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1Vubm5oLi4uLi4uIG91ciBhaXJzcGVlZCBpcyByZWFsbHkgZmFzdCEgV2UncmVcbmNsaW1iaW5nIG11Y2ggbW9yZSBxdWlja2x5IHRoYW4gdXN1YWwhISclSyVQ"
     },
@@ -1787,7 +1787,7 @@
       "speaker": "Aoi",
       "lc_offset": 32701,
       "original": "'Releasing!'%K%P",
-      "translation": "«Отцепляюсь!».%K%P",
+      "translation": "«Отцепляюсь!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1JlbGVhc2luZyEnJUslUA=="
     },
@@ -1859,7 +1859,7 @@
       "speaker": "Aoi",
       "lc_offset": 34335,
       "original": "'OK!'%K%P",
-      "translation": "«Отлично!».%K%P",
+      "translation": "«Отлично!»%K%P",
       "codec": "utf-8",
       "payload_base64": "J09LISclSyVQ"
     },
@@ -1979,7 +1979,7 @@
       "speaker": "Girl B",
       "lc_offset": 37021,
       "original": "'Hmm? What are those clouds?'%K%P",
-      "translation": "«М-м? Что это за облака?».%K%P",
+      "translation": "«М-м? Что это за облака?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0htbT8gV2hhdCBhcmUgdGhvc2UgY2xvdWRzPyclSyVQ"
     },
@@ -2027,7 +2027,7 @@
       "speaker": "Girl B",
       "lc_offset": 38141,
       "original": "'Hah! As always, you'll praise anything,\\nwon't you? ......Hmm?'%K%P",
-      "translation": "«Ха! Ты, как всегда, готова всё расхваливать... М-м?».%K%P",
+      "translation": "«Ха! Ты, как всегда, готова всё расхваливать... М-м?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0hhaCEgQXMgYWx3YXlzLCB5b3UnbGwgcHJhaXNlIGFueXRoaW5nLFxud29uJ3QgeW91PyAuLi4uLi5IbW0/JyVLJVA="
     },
@@ -2051,7 +2051,7 @@
       "speaker": "Girl A",
       "lc_offset": 39140,
       "original": "'Huh? ...... Something is flying up there?'%K%P",
-      "translation": "«А? ...Там что-то летит?».%K%P",
+      "translation": "«А? ...Там что-то летит?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J0h1aD8gLi4uLi4uIFNvbWV0aGluZyBpcyBmbHlpbmcgdXAgdGhlcmU/JyVLJVA="
     },
@@ -2075,7 +2075,7 @@
       "speaker": "Girl A",
       "lc_offset": 39331,
       "original": "'......The glider that we saw before!'%K%P",
-      "translation": "«...Тот самый планер, который мы видели раньше!».%K%P",
+      "translation": "«...Тот самый планер, который мы видели раньше!»%K%P",
       "codec": "utf-8",
       "payload_base64": "Jy4uLi4uLlRoZSBnbGlkZXIgdGhhdCB3ZSBzYXcgYmVmb3JlISclSyVQ"
     },
@@ -2087,7 +2087,7 @@
       "speaker": "Girl B",
       "lc_offset": 39436,
       "original": "'What are they doing so early in the morning,\\nI wonder?'%K%P",
-      "translation": "«Интересно, что они делают так рано утром?».%K%P",
+      "translation": "«Интересно, что они делают так рано утром?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1doYXQgYXJlIHRoZXkgZG9pbmcgc28gZWFybHkgaW4gdGhlIG1vcm5pbmcsXG5JIHdvbmRlcj8nJUslUA=="
     },
@@ -2099,7 +2099,7 @@
       "speaker": "Girl A",
       "lc_offset": 39560,
       "original": "'They're flying...... aren't they?'%K%P",
-      "translation": "«Они... летят, да?».%K%P",
+      "translation": "«Они... летят, да?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1RoZXkncmUgZmx5aW5nLi4uLi4uIGFyZW4ndCB0aGV5PyclSyVQ"
     },
@@ -2123,7 +2123,7 @@
       "speaker": "Girl A",
       "lc_offset": 39770,
       "original": "'Well, they're trying to go over there,\\naren't they?'%K%P",
-      "translation": "«Ну, они ведь направляются туда, верно?».%K%P",
+      "translation": "«Ну, они ведь направляются туда, верно?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J1dlbGwsIHRoZXkncmUgdHJ5aW5nIHRvIGdvIG92ZXIgdGhlcmUsXG5hcmVuJ3QgdGhleT8nJUslUA=="
     },
@@ -2135,7 +2135,7 @@
       "speaker": "Girl B",
       "lc_offset": 39891,
       "original": "'Over there?'%K%P",
-      "translation": "«Туда?».%K%P",
+      "translation": "«Туда?»%K%P",
       "codec": "utf-8",
       "payload_base64": "J092ZXIgdGhlcmU/JyVLJVA="
     },

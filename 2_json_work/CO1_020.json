@@ -815,7 +815,7 @@
       "speaker": null,
       "lc_offset": null,
       "original": "That's why she seems to be thinking 'I'm useless!'.%K%P",
-      "translation": "Поэтому ей, похоже, кажется, что она «совершенно бесполезна!».%K%P",
+      "translation": "Поэтому ей, похоже, кажется, что она «совершенно бесполезна!»%K%P",
       "codec": "utf-8",
       "payload_base64": "VGhhdCdzIHdoeSBzaGUgc2VlbXMgdG8gYmUgdGhpbmtpbmcgJ0knbSB1c2VsZXNzIScuJUslUA=="
     },

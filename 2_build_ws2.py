@@ -101,7 +101,14 @@ def find_safe_pointers(data: bytes, protected: list[tuple[int, int]]) -> list[in
             pointers.add(pos)
             continue
 
-        # 3. Условный переход вокруг видео/флага: 01 02 <var:2B> <float:4B> <addr1:4B> <addr2:4B>
+        # 3. Условный переход по переменной/флагу:
+        # Вариант А (1 адрес перехода): 01 02 <var:4B> <val:4B> <pad:2B> <addr:4B> (12 байт до addr)
+        if pos >= 12 and data[pos - 12:pos - 10] == b"\x01\x02":
+            if is_valid_target(val) and val > pos:
+                pointers.add(pos)
+                continue
+
+        # Вариант Б (2 адреса перехода): 01 02 <var:2B> <float:4B> <addr1:4B> <addr2:4B> (8 байт до addr1)
         if pos + 8 <= size and pos >= 8 and data[pos - 8:pos - 6] == b"\x01\x02":
             val2 = struct.unpack_from("<I", data, pos + 4)[0]
             if is_valid_target(val) and is_valid_target(val2) and val > pos and val2 >= val:
@@ -113,6 +120,7 @@ def find_safe_pointers(data: bytes, protected: list[tuple[int, int]]) -> list[in
         if data[pos - 2:pos] == b"\x02\x02" and is_valid_target(val) and val > pos:
             pointers.add(pos)
             continue
+
 
     return sorted(pointers)
 

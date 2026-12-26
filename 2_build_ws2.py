@@ -24,6 +24,7 @@ CHAR_BLOCK = re.compile(rb"char\x00([^\x00]*)\x00")
 
 def fix_quote_punctuation(text: str) -> str:
     """Выравнивает точку после закрывающей кавычки по правилам русской пунктуации."""
+    text = text.replace("…", "...")
     suffix = ""
     if text.endswith("%K%P"):
         suffix = "%K%P"
@@ -31,12 +32,18 @@ def fix_quote_punctuation(text: str) -> str:
     else:
         body = text.rstrip()
 
-    if body.endswith((".»", '."')) and not body.endswith(("..»", '.."')):
+    # Если внутри кавычек уже есть знак завершения (..., !, ?, .), ?), !)), убираем лишнюю точку снаружи
+    if body.endswith(("...».", '...".', "!».", '!".', "?».", '?".', ".)».", '.)".', "?)».", '?)".', "!)».", '!)".')):
+        body = body[:-1]
+    elif body.endswith(("...»", '..."', "!»", '!"', "?»", '?"', ".)»", '.)"', "?)»", '?)".', "!)»", '!)".')):
+        pass
+    elif body.endswith((".»", '."')) and not body.endswith(("..»", '.."')):
         body = body[:-2] + body[-1] + "."
-    elif body.endswith(("»", '"')) and len(body) >= 2 and body[-2] not in ".!?…":
+    elif body.endswith(("»", '"')) and len(body) >= 2 and body[-2] not in ".!?…)":
         body = body + "."
 
     return body + suffix
+
 
 
 def wrap_dialogue(text: str, max_len: int, block_idx: int = 0) -> str:
@@ -75,8 +82,10 @@ def find_safe_pointers(data: bytes, protected: list[tuple[int, int]]) -> list[in
     def is_valid_target(target: int) -> bool:
         if not (32 <= target < size) or is_protected_range(target, protected):
             return False
-        # Цель прыжка в AdvHD всегда указывает на начало команды (байт < 0x40 или >= 0xF0)
-        return (data[target] < 0x40) or (data[target] >= 0xF0)
+        if data[target:target + 5] == b"char\x00":
+            return True
+        # Цель прыжка в AdvHD всегда указывает на начало команды (байт < 0x40, >= 0xF0 или 0x64 смена фона)
+        return (data[target] < 0x40) or (data[target] >= 0xF0) or (data[target] == 0x64)
 
     for pos in range(16, size - 4):
         if is_protected_range(pos, protected) or is_protected_range(pos + 3, protected):
@@ -93,11 +102,15 @@ def find_safe_pointers(data: bytes, protected: list[tuple[int, int]]) -> list[in
             pointers.add(pos)
             continue
 
-        # 2. Стандартные переходы 0x07 <addr> и 0x06 <cond> <addr>
+        # 2 А. Стандартные переходы 0x07 <addr> и 0x06 <cond> <addr>
         if data[pos - 1] == 0x07 and data[pos - 2] in (0x00, 0xFF, 0x01, 0x02) and is_valid_target(val):
             pointers.add(pos)
             continue
         if pos >= 3 and data[pos - 2] == 0x06 and data[pos - 3] in (0x00, 0xFF, 0x01, 0x02) and is_valid_target(val):
+            pointers.add(pos)
+            continue
+        # 2 Б. Локальные прыжки внутри опкода выбора 0x0F: <id:1B> 0x00 0x06 <addr:4B>
+        if pos >= 3 and data[pos - 1] == 0x06 and data[pos - 2] == 0x00 and is_valid_target(val):
             pointers.add(pos)
             continue
 

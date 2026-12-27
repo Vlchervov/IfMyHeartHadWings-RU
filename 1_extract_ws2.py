@@ -89,8 +89,8 @@ def extract_choices(data: bytes) -> list[dict]:
             if any(b < 0x20 for b in raw_text):
                 valid = False
                 break
-
-            if text_end + 7 > size:
+            # Отсекаем системные команды движка (вывод спрайтов char/charYOR и т.п.)
+            if raw_text == b"char" or raw_text.startswith(b"char") or b"%" in raw_text:
                 valid = False
                 break
 

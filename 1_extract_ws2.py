@@ -94,6 +94,10 @@ def extract_choices(data: bytes) -> list[dict]:
                 valid = False
                 break
 
+            if text_end + 7 > size:
+                valid = False
+                break
+
             # Внутренний прыжок 0x06 может стоять через 1 байт (text_end + 2) или через 3 байта (text_end + 4)
             if data[text_end + 2] == 0x06:
                 next_cur = text_end + 7

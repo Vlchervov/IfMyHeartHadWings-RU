@@ -191,7 +191,9 @@ def build_file(json_path: Path, speaker_dict: dict[str, str], untranslated_speak
 
     replacements = []
     protected_ranges = []
+    handled_lc = set()
     translated_count = 0
+
 
     for b in blocks:
         b_idx = b["index"]
@@ -203,6 +205,7 @@ def build_file(json_path: Path, speaker_dict: dict[str, str], untranslated_speak
         lc_off = b.get("lc_offset")
         speaker = b.get("speaker")
         if lc_off is not None and speaker:
+            handled_lc.add(lc_off)
             name_start = lc_off + 3
             name_end = raw.find(b"\x00", name_start)
             if name_end > name_start:
@@ -230,6 +233,29 @@ def build_file(json_path: Path, speaker_dict: dict[str, str], untranslated_speak
             replacements.append((p_start, p_end, encode_game_text(trans, f"{ws2_name} блок #{b_idx}")))
             translated_count += 1
 
+    # Добор всех оставшихся тегов %LC <имя>\0 (если в JSON у блока стоял speaker: null)
+    lc_pos = 0
+    while True:
+        lc_pos = raw.find(b"%LC", lc_pos)
+        if lc_pos == -1:
+            break
+        if lc_pos not in handled_lc:
+            name_start = lc_pos + 3
+            name_end = raw.find(b"\x00", name_start)
+            if name_end > name_start and (name_end - name_start) <= 64:
+                raw_name = raw[name_start:name_end]
+                if all(b >= 0x20 for b in raw_name):
+                    sp_name = raw_name.decode("utf-8", errors="ignore").strip()
+                    if sp_name and "%" not in sp_name:
+                        protected_ranges.append((lc_pos, name_end + 1))
+                        ru_speaker = (speaker_dict.get(sp_name) or "").strip()
+                        if ru_speaker:
+                            replacements.append((name_start, name_end, encode_game_text(ru_speaker, f"{ws2_name} имя {sp_name}")))
+                        else:
+                            untranslated_speakers.add(sp_name)
+        lc_pos += 3
+
+    
     # 3. Варианты выбора (опкод 0x0F)
     for ch in choices:
         c_idx = ch.get("index", 0)
@@ -285,6 +311,7 @@ def build_file(json_path: Path, speaker_dict: dict[str, str], untranslated_speak
         out_buf.extend(r_bytes)
         cursor = r_end
     out_buf.extend(patched_raw[cursor:])
+
 
     if not verify_built_ws2(raw, bytes(out_buf), len(blocks), ws2_name):
         return
